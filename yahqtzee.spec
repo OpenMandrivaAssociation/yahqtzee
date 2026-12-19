@@ -1,7 +1,7 @@
 Name:           yahqtzee
 Version:        2009.10
 Summary:        A dice game written in C++ with Qt 4
-Release:        3
+Release:        4
 License:        GPL
 Group:          Graphical desktop/KDE
 URL:            https://www.qt-apps.org/content/show.php/YahQtzee?content=88126
@@ -25,7 +25,7 @@ A dice game written in C++ with Qt 4.
 
 %prep
 %setup -q -n yahtzee
-%patch0 -p1
+%patch 0 -p1
 
 %build
 
